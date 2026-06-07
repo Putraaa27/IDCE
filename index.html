@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>IDCE | Immersive Digital Campus Experience</title>
+
+  <meta
+    name="description"
+    content="Landing page interaktif IDCE untuk eksplorasi digital kampus ITSB dengan unsur data science, AI guide, virtual campus, dan registration funnel."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <section class="intro-screen" id="introScreen">
+    <div class="intro-bg">
+      <img src="./G.itsb.png" alt="Gedung ITSB" />
+    </div>
+
+    <div class="intro-overlay"></div>
+
+    <div class="intro-loading" id="introLoading">
+      <div class="loader-stage">
+        <div class="sinarmas-destination">
+          <div class="sinarmas-core">
+            <img src="./sinarmas_round.png" alt="Logo Sinar Mas" />
+          </div>
+        </div>
+
+        <div class="loader-track">
+          <div class="rolling-logo">
+            <img src="./logo_ITSB.png" alt="Logo ITSB" />
+          </div>
+        </div>
+      </div>
+
+      <p>Connecting ITSB Digital Campus to Sinar Mas Innovation Ecosystem</p>
+
+      <div class="loading-bar">
+        <span></span>
+      </div>
+    </div>
+
+    <div class="intro-content" id="introContent">
+      <p class="label">ITSB Digital Campus Experience</p>
+
+      <h1>Step Into The Future of Campus Exploration</h1>
+
+      <p>
+        Rasakan pengalaman mengenal kampus ITSB secara visual, interaktif, dan
+        modern melalui virtual campus, AI guide, simulasi kelas, student life,
+        gamification, data insight, dan jalur registrasi digital.
+      </p>
+
+      <div class="intro-actions">
+        <button type="button" class="btn primary" id="enterBtn">
+          Masuk ke IDCE
+        </button>
+
+        <a href="#location" class="btn ghost" id="introMapBtn">
+          Lihat Lokasi Kampus
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand">
+      <span>IDCE</span>
+      <small>Immersive Digital Campus Experience</small>
+    </a>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#why">Why</a>
+      <a href="#experience">Experience</a>
+      <a href="#hotspot">Hotspot</a>
+      <a href="#simulation">Simulation</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#mission">Mission</a>
+      <a href="#register">Register</a>
+    </nav>
+
+    <div class="nav-right">
+      <a
+        href="https://reg.itsb.ac.id/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-cta"
+        id="pmbNavBtn"
+      >
+        Portal PMB
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <p class="label">Immersive Digital Campus Experience</p>
+
+        <h2>Jelajahi Kampus ITSB dengan Cara yang Lebih Hidup.</h2>
+
+        <p class="hero-text">
+          IDCE membantu calon mahasiswa mengenal kampus melalui pengalaman
+          visual, AI campus guide, virtual campus, simulasi kelas, student-life
+          preview, gamification, dan registration funnel yang lebih mudah.
+          Konsep ini dirancang sebagai demo awal digital marketing kampus yang
+          modern, terukur, dan berbasis pengalaman pengguna.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#experience" class="btn primary">Mulai Eksplorasi</a>
+          <a href="#register" class="btn ghost">Daftar Minat</a>
+        </div>
+
+        <div class="stats-row">
+          <div class="mini-card">
+            <strong>360°</strong>
+            <span>Campus View</span>
+          </div>
+
+          <div class="mini-card">
+            <strong>AI</strong>
+            <span>Smart Guide</span>
+          </div>
+
+          <div class="mini-card">
+            <strong>12</strong>
+            <span>Mission Flow</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="main-preview-card">
+          <div class="preview-img">
+            <img src="./G.itsb.png" alt="Gedung Kampus ITSB" />
+            <span>Live Campus Preview</span>
+          </div>
+
+          <div class="preview-body">
+            <h3>ITSB Virtual Preview</h3>
+            <p>
+              Tampilan awal ini menjadi pintu masuk bagi calon mahasiswa untuk
+              memahami suasana kampus, fasilitas, aktivitas akademik, dan alur
+              pendaftaran secara lebih visual.
+            </p>
+          </div>
+
+          <div class="progress-box">
+            <div class="progress-info">
+              <span>Campus Mapping</span>
+              <strong>92%</strong>
+            </div>
+            <div class="progress-line">
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="why">
+      <div class="section-header reveal">
+        <p class="label">Why It Matters</p>
+        <h2>Bukan Sekadar Kampus. Ini Pengalaman Digital Sebelum Datang Langsung.</h2>
+        <p>
+          IDCE mengubah cara calon mahasiswa mengenal ITSB. Mereka tidak hanya
+          membaca informasi formal, tetapi dapat melihat suasana kampus,
+          mencoba pengalaman interaktif, bertanya ke AI Guide, dan memahami
+          proses pendaftaran dengan lebih jelas.
+        </p>
+      </div>
+
+      <div class="why-layout">
+        <div class="why-metrics reveal">
+          <div class="metric">
+            <strong>3x</strong>
+            <span>lebih menarik dibanding konten kampus statis</span>
+          </div>
+
+          <div class="metric">
+            <strong>24/7</strong>
+            <span>kampus bisa dijelajahi secara digital kapan saja</span>
+          </div>
+
+          <div class="metric">
+            <strong>1</strong>
+            <span>alur dari eksplorasi sampai registrasi minat</span>
+          </div>
+        </div>
+
+        <div class="orbit-box reveal">
+          <div class="orbit-center">
+            <span>IDCE</span>
+            <small>Campus Experience</small>
+          </div>
+
+          <div class="orbit-item orbit-1">Virtual Campus</div>
+          <div class="orbit-item orbit-2">AI Guide</div>
+          <div class="orbit-item orbit-3">Data Insight</div>
+          <div class="orbit-item orbit-4">Registration</div>
+        </div>
+      </div>
+
+      <div class="card-grid three">
+        <article class="feature-card reveal">
+          <span class="number">01</span>
+          <h3>Visual dan Mudah Dipahami</h3>
+          <p>
+            Informasi kampus disajikan melalui gambar, interaksi, dan alur
+            digital sehingga calon mahasiswa lebih mudah membayangkan suasana
+            kampus sebelum datang langsung.
+          </p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="number">02</span>
+          <h3>Eksplorasi yang Terarah</h3>
+          <p>
+            Pengunjung diarahkan melalui fitur utama seperti virtual preview,
+            hotspot kampus, simulasi kelas, student story, dan AI guide agar
+            pengalaman tetap jelas.
+          </p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="number">03</span>
+          <h3>Keputusan Lebih Percaya</h3>
+          <p>
+            Tampilan modern, lokasi Google Maps, informasi PMB, dan form
+            registrasi membantu calon mahasiswa mengambil langkah lanjutan
+            dengan lebih yakin.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-header reveal">
+        <p class="label">Experience Modules</p>
+        <h2>Fitur Utama IDCE</h2>
+        <p>
+          Setiap fitur dirancang untuk membangun perjalanan calon mahasiswa
+          dari tahap mengenal kampus, mengeksplorasi fasilitas, memahami
+          aktivitas akademik, hingga masuk ke proses registrasi minat.
+        </p>
+      </div>
+
+      <div class="experience-layout reveal">
+        <div class="tabs">
+          <button type="button" class="tab-btn active" data-tab="virtual">
+            Virtual Campus
+          </button>
+          <button type="button" class="tab-btn" data-tab="guide">
+            AI Campus Guide
+          </button>
+          <button type="button" class="tab-btn" data-tab="student">
+            Student Life Preview
+          </button>
+          <button type="button" class="tab-btn" data-tab="game">
+            Gamification
+          </button>
+        </div>
+
+        <div class="experience-preview">
+          <div class="experience-img">
+            <img src="./G.itsb.png" alt="Experience Kampus ITSB" />
+          </div>
+
+          <div class="experience-copy">
+            <p class="status" id="featureStatus">Campus Mapping Active</p>
+            <h3 id="featureTitle">Virtual Campus</h3>
+            <p id="featureText">
+              Pengunjung dapat melihat suasana kampus ITSB secara digital
+              dengan tampilan modern, visual gedung utama, dan alur eksplorasi
+              yang mudah dipahami.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="hotspot">
+      <div class="section-header reveal">
+        <p class="label">Campus Hotspot Explorer</p>
+        <h2>Eksplorasi Titik Penting Kampus</h2>
+        <p>
+          Bagian ini berfungsi seperti digital twin ringan. Pengunjung dapat
+          memilih titik kampus untuk melihat fungsi area, manfaat, dan
+          pengalaman yang ditawarkan.
+        </p>
+      </div>
+
+      <div class="hotspot-layout">
+        <div class="hotspot-map reveal">
+          <div class="hotspot-img">
+            <img src="./G.itsb.png" alt="Hotspot Kampus ITSB" />
+
+            <button class="point point-1 active" data-hotspot="main" type="button">1</button>
+            <button class="point point-2" data-hotspot="classroom" type="button">2</button>
+            <button class="point point-3" data-hotspot="lab" type="button">3</button>
+            <button class="point point-4" data-hotspot="student" type="button">4</button>
+            <button class="point point-5" data-hotspot="admission" type="button">5</button>
+          </div>
+        </div>
+
+        <div class="hotspot-info reveal">
+          <p class="status" id="hotspotLabel">Hotspot Active</p>
+          <h3 id="hotspotTitle">Gedung Utama ITSB</h3>
+          <p id="hotspotText">
+            Pusat identitas kampus yang menjadi gerbang utama pengalaman
+            akademik, informasi, dan eksplorasi digital ITSB.
+          </p>
+
+          <ul id="hotspotList">
+            <li>Area utama pengenalan kampus</li>
+            <li>Visual landmark kampus</li>
+            <li>Titik awal eksplorasi IDCE</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="simulation">
+      <div class="section-header reveal">
+        <p class="label">Live Classroom Simulation</p>
+        <h2>Simulasi Suasana Kelas dan Pembelajaran</h2>
+        <p>
+          Simulasi ini menunjukkan bagaimana calon mahasiswa dapat melihat
+          suasana kelas, aktivitas diskusi, dan pembelajaran berbasis proyek
+          sebagai gambaran awal pengalaman akademik.
+        </p>
+      </div>
+
+      <div class="simulation-grid">
+        <article class="simulation-card big reveal">
+          <div class="live-head">
+            <span></span>
+            <p>Kelas Sedang Berlangsung</p>
+          </div>
+
+          <h3>Introduction to Data & Digital Learning</h3>
+          <p>
+            Simulasi kelas interaktif yang menampilkan suasana pembelajaran,
+            diskusi, dan penjelasan materi secara modern.
+          </p>
+
+          <div class="tag-row">
+            <span>Interactive Session</span>
+            <span>Case Discussion</span>
+            <span>Student Engagement</span>
+          </div>
+        </article>
+
+        <article class="simulation-card reveal">
+          <h4>Dosen Menjelaskan Materi</h4>
+          <p>Preview pengalaman akademik yang lebih nyata dan meyakinkan.</p>
+        </article>
+
+        <article class="simulation-card reveal">
+          <h4>Mahasiswa Diskusi</h4>
+          <p>Menampilkan suasana kolaborasi dan aktivitas kelas yang hidup.</p>
+        </article>
+
+        <article class="simulation-card reveal">
+          <h4>Project-Based Learning</h4>
+          <p>Pembelajaran dekat dengan praktik dan pengembangan skill.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="stories">
+      <div class="section-header reveal">
+        <p class="label">Interactive Student Story</p>
+        <h2>Preview Student Life dan Campus Story</h2>
+        <p>
+          Bagian ini memberikan nuansa seperti student vlog agar calon mahasiswa
+          dapat membayangkan keseharian kampus, kegiatan kolaborasi, dan
+          aktivitas komunitas secara lebih manusiawi.
+        </p>
+      </div>
+
+      <div class="card-grid three">
+        <article class="story-card reveal">
+          <span>Story 01</span>
+          <h3>Day in Campus</h3>
+          <p>
+            Gambaran keseharian mahasiswa dari datang ke kampus, belajar,
+            berdiskusi, hingga mengikuti kegiatan.
+          </p>
+        </article>
+
+        <article class="story-card reveal">
+          <span>Story 02</span>
+          <h3>Project & Collaboration</h3>
+          <p>
+            Mahasiswa bekerja sama menyelesaikan tugas, studi kasus, dan proyek
+            berbasis teknologi.
+          </p>
+        </article>
+
+        <article class="story-card reveal">
+          <span>Story 03</span>
+          <h3>Community & Organization</h3>
+          <p>
+            Pengalaman mengikuti kegiatan kampus, komunitas, seminar, dan
+            aktivitas mahasiswa lainnya.
+          </p>
+        </article>
+      </div>
+
+      <div class="social-row reveal">
+        <a
+          href="https://www.instagram.com/itsbofficial/"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="igItsbBtn"
+        >
+          Instagram ITSB
+        </a>
+
+        <a
+          href="https://www.instagram.com/pmbitsb/"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="igPmbBtn"
+        >
+          Instagram PMB ITSB
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="activity">
+      <div class="section-header reveal">
+        <p class="label">Real-Time Student Activity Feed</p>
+        <h2>Aktivitas Kampus yang Sedang Berjalan</h2>
+        <p>
+          Feed ini menunjukkan contoh bagaimana aktivitas kampus dapat disajikan
+          secara dinamis. Dalam implementasi nyata, data dapat dihubungkan
+          dengan kalender akademik, event kampus, dan agenda PMB.
+        </p>
+      </div>
+
+      <div class="activity-feed">
+        <article class="activity-card reveal">
+          <span>08:00</span>
+          <h3>Kelas Reguler Dimulai</h3>
+          <p>Aktivitas pembelajaran pagi berlangsung di area akademik kampus.</p>
+        </article>
+
+        <article class="activity-card reveal">
+          <span>10:30</span>
+          <h3>Workshop Teknologi dan Data</h3>
+          <p>Preview kegiatan yang mendukung penguatan skill mahasiswa.</p>
+        </article>
+
+        <article class="activity-card reveal">
+          <span>13:00</span>
+          <h3>Konsultasi PMB</h3>
+          <p>Calon mahasiswa dapat melihat alur informasi dan bantuan daftar.</p>
+        </article>
+
+        <article class="activity-card reveal">
+          <span>15:30</span>
+          <h3>Kegiatan Mahasiswa</h3>
+          <p>Suasana kampus aktif dengan organisasi, komunitas, dan event.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="dashboard">
+      <div class="section-header reveal">
+        <p class="label">Data Science Insight Dashboard</p>
+        <h2>Dashboard Analitik untuk Mengukur Minat Calon Mahasiswa.</h2>
+        <p>
+          Sebagai demo awal, bagian ini menampilkan simulasi data digital
+          marketing kampus. Data ini dapat digunakan untuk membaca minat
+          pengunjung, efektivitas fitur, dan peluang konversi ke registrasi.
+        </p>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="chart-card reveal">
+          <div class="chart-head">
+            <div>
+              <p class="status">Conversion Funnel</p>
+              <h3>Alur dari Awareness ke Registrasi</h3>
+            </div>
+            <strong>32%</strong>
+          </div>
+
+          <div class="funnel-chart">
+            <div class="funnel-row">
+              <span>Awareness</span>
+              <div><i style="width: 100%"></i></div>
+              <b>100</b>
+            </div>
+
+            <div class="funnel-row">
+              <span>Explore</span>
+              <div><i style="width: 76%"></i></div>
+              <b>76</b>
+            </div>
+
+            <div class="funnel-row">
+              <span>AI Guide</span>
+              <div><i style="width: 58%"></i></div>
+              <b>58</b>
+            </div>
+
+            <div class="funnel-row">
+              <span>Register</span>
+              <div><i style="width: 32%"></i></div>
+              <b>32</b>
+            </div>
+          </div>
+        </article>
+
+        <article class="chart-card reveal">
+          <div class="chart-head">
+            <div>
+              <p class="status">Feature Interest</p>
+              <h3>Minat Pengunjung per Fitur</h3>
+            </div>
+            <strong>4</strong>
+          </div>
+
+          <div class="bar-chart">
+            <div class="bar-item">
+              <span>Virtual</span>
+              <div><i style="height: 92%"></i></div>
+              <b>92</b>
+            </div>
+
+            <div class="bar-item">
+              <span>AI</span>
+              <div><i style="height: 78%"></i></div>
+              <b>78</b>
+            </div>
+
+            <div class="bar-item">
+              <span>Story</span>
+              <div><i style="height: 66%"></i></div>
+              <b>66</b>
+            </div>
+
+            <div class="bar-item">
+              <span>PMB</span>
+              <div><i style="height: 54%"></i></div>
+              <b>54</b>
+            </div>
+          </div>
+        </article>
+
+        <article class="chart-card wide reveal">
+          <div class="chart-head">
+            <div>
+              <p class="status">Engagement Trend</p>
+              <h3>Simulasi Interaksi Pengunjung</h3>
+            </div>
+            <strong>+41%</strong>
+          </div>
+
+          <div class="line-chart">
+            <svg viewBox="0 0 620 220" role="img" aria-label="Engagement trend chart">
+              <path class="grid-line" d="M30 180 H590"></path>
+              <path class="grid-line" d="M30 130 H590"></path>
+              <path class="grid-line" d="M30 80 H590"></path>
+              <path class="chart-area" d="M40 165 L140 150 L240 118 L340 124 L440 84 L560 58 L560 190 L40 190 Z"></path>
+              <path class="chart-line" d="M40 165 L140 150 L240 118 L340 124 L440 84 L560 58"></path>
+              <circle cx="40" cy="165" r="6"></circle>
+              <circle cx="140" cy="150" r="6"></circle>
+              <circle cx="240" cy="118" r="6"></circle>
+              <circle cx="340" cy="124" r="6"></circle>
+              <circle cx="440" cy="84" r="6"></circle>
+              <circle cx="560" cy="58" r="6"></circle>
+            </svg>
+
+            <div class="line-labels">
+              <span>Visit</span>
+              <span>Explore</span>
+              <span>Hotspot</span>
+              <span>AI</span>
+              <span>Story</span>
+              <span>Register</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="innovation">
+      <div class="section-header reveal">
+        <p class="label">Digital Twin & Event Platform</p>
+        <h2>Satu Ekosistem untuk Branding, Eksplorasi, dan Konversi.</h2>
+        <p>
+          IDCE dapat dikembangkan sebagai platform digital marketing kampus
+          yang menghubungkan visual experience, event kampus, AI assistant,
+          dashboard insight, dan funnel PMB dalam satu alur.
+        </p>
+      </div>
+
+      <div class="card-grid three">
+        <article class="feature-card reveal">
+          <span class="number">04</span>
+          <h3>Digital Twin Campus</h3>
+          <p>
+            Representasi digital kampus dengan titik eksplorasi, preview
+            fasilitas, dan gambaran suasana belajar.
+          </p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="number">05</span>
+          <h3>Immersive Event Platform</h3>
+          <p>
+            Mendukung promosi open campus, workshop, seminar, dan kegiatan PMB
+            dalam format digital yang menarik.
+          </p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="number">06</span>
+          <h3>Insight-Driven Marketing</h3>
+          <p>
+            Interaksi pengguna dapat dianalisis untuk melihat minat fitur,
+            efektivitas konten, dan potensi konversi pendaftaran.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="mission">
+      <div class="section-header reveal">
+        <p class="label">Gamification Mission</p>
+        <h2>Selesaikan Misi Eksplorasi Kampus</h2>
+        <p>
+          Fitur ini membuat pengunjung lebih aktif. Setiap aksi akan dihitung
+          sebagai progress, sehingga pengalaman eksplorasi terasa lebih
+          interaktif dan terarah.
+        </p>
+      </div>
+
+      <div class="mission-layout">
+        <div class="mission-list reveal">
+          <div class="mission-item">
+            <input type="checkbox" id="m1" class="mission-check" />
+            <label for="m1">Explore Virtual Campus</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m2" class="mission-check" />
+            <label for="m2">Open Campus Hotspot</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m3" class="mission-check" />
+            <label for="m3">Join Classroom Simulation</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m4" class="mission-check" />
+            <label for="m4">View Student Story</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m5" class="mission-check" />
+            <label for="m5">Check Activity Feed</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m6" class="mission-check" />
+            <label for="m6">Open Data Dashboard</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m7" class="mission-check" />
+            <label for="m7">Ask AI Campus Guide</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m8" class="mission-check" />
+            <label for="m8">Open Instagram ITSB</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m9" class="mission-check" />
+            <label for="m9">Open Google Maps Location</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m10" class="mission-check" />
+            <label for="m10">Open PMB Portal</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m11" class="mission-check" />
+            <label for="m11">Read Innovation Platform</label>
+          </div>
+
+          <div class="mission-item">
+            <input type="checkbox" id="m12" class="mission-check" />
+            <label for="m12">Submit Registration Interest</label>
+          </div>
+        </div>
+
+        <div class="mission-status reveal">
+          <p class="status">Mission Tracker</p>
+          <h3 id="missionTitle">Campus Explorer in Progress</h3>
+          <p id="missionText">
+            Selesaikan misi untuk melihat status eksplorasi kampus kamu.
+          </p>
+
+          <div class="mission-progress">
+            <div>
+              <span id="missionBar"></span>
+            </div>
+            <strong id="missionCounter">0/12 Completed</strong>
+          </div>
+
+          <div class="system-ready">
+            <span></span>
+            <p>Demo system is running smoothly</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ai">
+      <div class="section-header reveal">
+        <p class="label">AI Assistant</p>
+        <h2>AI Campus Guide</h2>
+        <p>
+          Simulasi asisten digital untuk membantu calon mahasiswa memahami
+          kampus, program studi, fasilitas, lokasi, dan proses pendaftaran.
+        </p>
+      </div>
+
+      <div class="chat-box reveal">
+        <div class="chat-head">
+          <strong>AI Campus Guide</strong>
+          <span>Online</span>
+        </div>
+
+        <div class="chat-message bot">
+          Halo, saya AI Campus Guide ITSB. Mau tahu apa tentang kampus?
+        </div>
+
+        <div class="quick-question">
+          <button
+            type="button"
+            data-answer="ITSB memiliki suasana kampus modern yang mendukung kegiatan akademik, teknologi, kolaborasi mahasiswa, dan pengembangan karier."
+          >
+            Bagaimana suasana kampus?
+          </button>
+
+          <button
+            type="button"
+            data-answer="Kamu bisa mulai dari eksplorasi kampus, melihat fitur virtual, membaca informasi PMB, lalu mengisi form registrasi minat di halaman ini."
+          >
+            Bagaimana cara daftar?
+          </button>
+
+          <button
+            type="button"
+            data-answer="IDCE adalah pengalaman digital kampus yang menghadirkan virtual campus, AI guide, hotspot kampus, simulasi kelas, student story, activity feed, data dashboard, dan registration funnel."
+          >
+            Apa itu IDCE?
+          </button>
+        </div>
+
+        <div class="chat-message answer" id="aiAnswer">
+          Pilih pertanyaan di atas untuk melihat jawaban AI.
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="impact">
+      <div class="section-header reveal">
+        <p class="label">Expected Impact</p>
+        <h2>Dampak yang Diharapkan</h2>
+        <p>
+          Dampak berikut merupakan simulasi indikator awal untuk menunjukkan
+          bagaimana IDCE dapat mendukung digital marketing kampus secara lebih
+          terukur.
+        </p>
+      </div>
+
+      <div class="card-grid three">
+        <article class="impact-card reveal">
+          <strong class="counter" data-target="85">0</strong><span>%</span>
+          <p>Higher trust and awareness</p>
+        </article>
+
+        <article class="impact-card reveal">
+          <strong class="counter" data-target="78">0</strong><span>%</span>
+          <p>Stronger emotional branding</p>
+        </article>
+
+        <article class="impact-card reveal">
+          <strong class="counter" data-target="90">0</strong><span>%</span>
+          <p>More interactive engagement</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="register">
+      <div class="section-header reveal">
+        <p class="label">Registration Funnel</p>
+        <h2>Daftar Minat Kampus ITSB</h2>
+        <p>
+          Form ini menjadi tahap akhir dari demo funnel. Calon mahasiswa yang
+          sudah melihat kampus, membaca informasi, dan mencoba fitur interaktif
+          dapat langsung mengirim minat pendaftaran.
+        </p>
+      </div>
+
+      <form
+        class="register-form reveal"
+        action="https://formsubmit.co/luthfiakhyarhsb27@gmail.com"
+        method="POST"
+      >
+        <input type="hidden" name="_subject" value="Pendaftaran Minat Baru dari Landing Page IDCE" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input id="nama" type="text" name="Nama Lengkap" placeholder="Masukkan nama kamu" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Aktif</label>
+            <input id="email" type="email" name="Email" placeholder="contoh@email.com" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="wa">Nomor WhatsApp</label>
+            <input id="wa" type="text" name="WhatsApp" placeholder="08xxxxxxxxxx" required />
+          </div>
+
+          <div class="form-group">
+            <label for="prodi">Minat Program Studi</label>
+            <select id="prodi" name="Minat Program Studi" required>
+              <option value="">Pilih program studi</option>
+              <option value="Sains Data">Sains Data</option>
+              <option value="Informatika">Informatika</option>
+              <option value="Bisnis Digital">Bisnis Digital</option>
+              <option value="Teknik Industri">Teknik Industri</option>
+              <option value="Program Studi Lainnya">Program Studi Lainnya</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="pesan">Pertanyaan atau Catatan</label>
+          <textarea id="pesan" name="Pesan" placeholder="Tulis pertanyaan kamu tentang ITSB"></textarea>
+        </div>
+
+        <button class="submit-btn" type="submit">
+          Kirim Registrasi Minat
+        </button>
+      </form>
+    </section>
+
+    <section class="section alt" id="location">
+      <div class="section-header reveal">
+        <p class="label">Campus Location</p>
+        <h2>Lokasi Kampus ITSB</h2>
+        <p>
+          Institut Teknologi Sains Bandung berada di Kota Deltamas Lot-A1 CBD,
+          Jl. Ganesha Boulevard No.1, Pasirranji, Cikarang Pusat, Kabupaten
+          Bekasi, Jawa Barat 17530.
+        </p>
+      </div>
+
+      <div class="location-layout">
+        <div class="location-card reveal">
+          <h3>Institut Teknologi Sains Bandung</h3>
+          <p>
+            Buka lokasi kampus langsung melalui Google Maps atau lanjutkan ke
+            portal PMB resmi ITSB.
+          </p>
+
+          <div class="location-actions">
+            <a
+              class="maps-btn"
+              id="mapsBtn"
+              href="https://www.google.com/maps/search/?api=1&query=Institut%20Teknologi%20Sains%20Bandung"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Buka di Google Maps
+            </a>
+
+            <a
+              class="maps-btn secondary"
+              id="pmbLocationBtn"
+              href="https://reg.itsb.ac.id/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Buka Portal PMB
+            </a>
+          </div>
+        </div>
+
+        <div class="map-frame reveal">
+          <iframe
+            title="Lokasi Kampus ITSB"
+            src="https://www.google.com/maps?q=Institut%20Teknologi%20Sains%20Bandung&output=embed"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>IDCE | Immersive Digital Campus Experience for ITSB Digital Marketing Innovation</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
